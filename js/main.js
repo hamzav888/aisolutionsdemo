@@ -11,15 +11,6 @@
   toggle.addEventListener('click', function () { setNav(!nav.classList.contains('is-open')); });
   nav.addEventListener('click', function (e) { if (e.target.closest('a')) setNav(false); });
 
-  // No backend: compose a draft in the visitor's own email program.
-  $('contact-form').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var body = $('message').value + '\n\n' + $('name').value + '\n' + $('email').value;
-    window.location.href = 'mailto:hello@aiapplicationsandsolutions.com?subject=' +
-      encodeURIComponent('Message from ' + $('name').value) + '&body=' + encodeURIComponent(body);
-    $('form-status').textContent = 'Your message is ready to send from your email program. If nothing opened, write to the address on this page.';
-  });
-
   var still = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // Hero: tangled ideas on the left settle into parallel lines on the right.
