@@ -50,49 +50,35 @@
     </div>
   </section>
 
-  <section class="section demo" id="process">
-    <div class="container demo-grid">
-      <div>
-        <h2>From a rough sketch to your phone.</h2>
-        <p class="lead">Every app we release goes through the same four stages. Pick one to see it take shape.</p>
-        <div class="picker" role="group" aria-label="App stages">
-          <button type="button" data-stage="0" aria-pressed="true">Idea</button>
-          <button type="button" data-stage="1" aria-pressed="false">Design</button>
-          <button type="button" data-stage="2" aria-pressed="false">Test</button>
-          <button type="button" data-stage="3" aria-pressed="false">Release</button>
-        </div>
-      </div>
-      <div class="stage" id="stage" data-now="0">
-        <div class="phone" aria-hidden="true">
-          <div class="screen"><u class="top"></u><u class="card"></u><div class="tiles"><u></u><u></u><u></u><u></u></div><u class="cta"></u></div>
-          <span class="touch"></span><span class="badge">Released</span>
-        </div>
-        <p id="stage-text" aria-live="polite">We start with one idea and sketch the simplest version of it.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="values">
+  <section class="section" id="process">
     <div class="container">
-      <div class="section-head"><h2>What we want in every app</h2></div>
-      <div class="services">
-        <article class="wide mint"><div><h3>Clear from the first tap</h3><p>You should know what to do as soon as the app opens.</p></div>
-          <div class="viz viz-tap" aria-hidden="true"><span>Open</span><b></b><span>Tap</span><b></b><span class="on">Enjoy</span></div></article>
-        <article class="dark"><div><h3>Smart where it counts</h3><p>We use AI when it makes the app better. If it doesn't help, we leave it out.</p></div>
-          <div class="viz viz-wave" aria-hidden="true"><i style="--h:26%"></i><i style="--h:48%"></i><i style="--h:80%"></i><i style="--h:55%"></i><i style="--h:100%"></i><i style="--h:70%"></i><i style="--h:40%"></i><i style="--h:62%"></i><i style="--h:30%"></i></div></article>
-        <article class="sand"><div><h3>Finished with care</h3><p>Sound, motion and small details all get our full attention.</p></div>
-          <svg class="viz" viewBox="0 0 340 150" aria-hidden="true"><g stroke="#cfae6d" stroke-width="1"><path d="M10 20H330M10 75H330M10 130H330M60 5V145M170 5V145M280 5V145"/></g><path d="M60 130C150 130 190 20 280 20" fill="none" stroke="#06231f" stroke-width="5" stroke-linecap="round"/><path d="M60 130H155M280 20H185" stroke="#b16a17" stroke-width="2"/><g fill="#fff" stroke="#b16a17" stroke-width="3"><circle cx="155" cy="130" r="7"/><circle cx="185" cy="20" r="7"/></g><g fill="#06231f"><circle cx="60" cy="130" r="8"/><circle cx="280" cy="20" r="8"/></g></svg></article>
-        <article class="wide mist"><div><h3>Better after launch</h3><p>Release day is the start. We listen to the people using our apps and keep improving them.</p></div>
-          <div class="viz viz-chat" aria-hidden="true"><p class="q">Could the text be bigger?</p><div class="a">Good idea. It's in the next update.</div></div></article>
+      <div class="section-head"><h2>How an app comes together</h2><p>Every app we release moves through four stages, from the first sketch to the finished product.</p></div>
+      <ol class="stages">
+        <li class="idea"><div class="shot"><div class="phone" aria-hidden="true"><div class="screen"><u class="top"></u><u class="card"></u><div class="tiles"><u></u><u></u><u></u><u></u></div><u class="cta"></u></div></div></div><h3>Idea</h3><p>We start with one idea and sketch the simplest version of it.</p></li>
+        <li class="design"><div class="shot"><div class="phone" aria-hidden="true"><div class="screen"><u class="top"></u><u class="card"></u><div class="tiles"><u></u><u></u><u></u><u></u></div><u class="cta"></u></div></div></div><h3>Design</h3><p>We choose the layout, colors and motion that give it character.</p></li>
+        <li class="test"><div class="shot"><div class="phone" aria-hidden="true"><div class="screen"><u class="top"></u><u class="card"></u><div class="tiles"><u></u><u></u><u></u><u></u></div><u class="cta"></u></div><span class="touch"></span></div></div><h3>Test</h3><p>We put it in real hands, find where people get stuck and fix it.</p></li>
+        <li class="release"><div class="shot"><div class="phone" aria-hidden="true"><div class="screen"><u class="top"></u><u class="card"></u><div class="tiles"><u></u><u></u><u></u><u></u></div><u class="cta"></u></div><span class="badge">Released</span></div></div><h3>Release</h3><p>We launch it, listen to feedback and keep making it better.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section values" id="values">
+    <div class="container">
+      <div class="section-head"><h2>What matters to us</h2><p>Four standards guide the choices we make in every app.</p></div>
+      <div class="value-grid">
+        <article><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="6"/><circle cx="24" cy="24" r="13"/><circle cx="24" cy="24" r="20"/></svg><h3>Clear from the first tap</h3><p>You should know what to do as soon as the app opens.</p></article>
+        <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 19v10M15 12v24M24 5v38M33 14v20M42 20v8"/></svg><h3>Smart where it counts</h3><p>We use AI when it makes the app better. If it doesn't help, we leave it out.</p></article>
+        <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40C26 40 22 8 42 8M6 40h17M42 8H25"/><circle cx="25" cy="40" r="2.5"/><circle cx="23" cy="8" r="2.5"/></svg><h3>Finished with care</h3><p>Sound, motion and small details all get our full attention.</p></article>
+        <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M41 24a17 17 0 1 1-5-12M36 4v9h-9"/></svg><h3>Better after launch</h3><p>Release day is the start. We keep improving our apps with the people who use them.</p></article>
       </div>
     </div>
   </section>
 
-  <section class="custom band" id="custom">
-    <div class="container custom-row">
+  <section class="section custom" id="custom">
+    <div class="container"><div class="custom-row">
       <div><h2>Need an app of your own?</h2><p>Our own apps come first, but we take on a few custom builds when the idea is a good fit.</p></div>
       <a class="btn btn-dark" href="#contact">Ask about a custom build</a>
-    </div>
+    </div></div>
   </section>
 
   <section class="section contact" id="contact">

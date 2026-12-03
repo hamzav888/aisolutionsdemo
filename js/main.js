@@ -20,20 +20,7 @@
     $('form-status').textContent = 'Your message is ready to send from your email program. If nothing opened, write to the address on this page.';
   });
 
-  // App stages
   var still = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var texts = ['We start with one idea and sketch the simplest version of it.',
-    'We choose the colors, layout and motion that give the app its character.',
-    'We put it in real hands, watch where people get stuck and fix it.',
-    'We release it, listen to feedback and keep making it better.'];
-  var picks = document.querySelectorAll('[data-stage]');
-  picks.forEach(function (b) {
-    b.addEventListener('click', function () {
-      picks.forEach(function (p) { p.setAttribute('aria-pressed', String(p === b)); });
-      $('stage').dataset.now = b.dataset.stage;
-      $('stage-text').textContent = texts[+b.dataset.stage];
-    });
-  });
 
   // Hero: tangled ideas on the left settle into parallel lines on the right.
   var canvas = $('threads'), g = canvas.getContext('2d'), w, h, raf = 0, visible = true;
